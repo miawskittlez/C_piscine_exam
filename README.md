@@ -1,6 +1,6 @@
 # C Piscine Exam Practice
 
-**Written:** December 1, 2026
+**UPDATED:** December 1, 2026
 
 A personal collection of C Piscine exam exercises, grouped by level. Each
 exercise has its own folder with a `.txt` prompt and its C source file(s).
